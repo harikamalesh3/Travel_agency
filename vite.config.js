@@ -3,6 +3,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
+  base: '/Travel_agency/',
   build: {
     rollupOptions: {
       input: {
